@@ -1,0 +1,17 @@
+Dish: Rechta
+Country: Algeria
+
+Ingredients:
+- Rechta noodles
+- Chicken
+- Chickpeas
+- Onion
+- Cinnamon
+- Salt
+- Pepper
+
+Preparation:
+1. Cook the chicken with onion, spices, and chickpeas.
+2. Steam the rechta noodles.
+3. Mix the noodles with the sauce and chicken.
+4. Serve hot.

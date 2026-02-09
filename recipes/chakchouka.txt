@@ -1,0 +1,18 @@
+Dish: Chakchouka
+Country: Algeria / Tunisia
+
+Ingredients:
+- Tomatoes
+- Green peppers
+- Eggs
+- Onion
+- Garlic
+- Olive oil
+- Salt
+- Pepper
+
+Preparation:
+1. Fry onion and garlic in olive oil.
+2. Add peppers and tomatoes and cook slowly.
+3. Make small holes and add eggs.
+4. Cook until eggs are done and serve hot.

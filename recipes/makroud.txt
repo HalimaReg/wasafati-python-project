@@ -1,0 +1,15 @@
+Dish: Makroud
+Country: Algeria / Tunisia
+
+Ingredients:
+- Semolina
+- Dates paste
+- Butter
+- Honey
+- Orange blossom water
+
+Preparation:
+1. Mix semolina with butter and water.
+2. Fill with date paste and shape.
+3. Fry until golden.
+4. Dip in warm honey before serving.

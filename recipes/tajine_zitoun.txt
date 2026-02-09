@@ -1,0 +1,18 @@
+Dish: Tajine Zitoun
+Country: Algeria
+
+Ingredients:
+- Chicken
+- Green olives
+- Onion
+- Garlic
+- Lemon
+- Olive oil
+- Salt
+- Pepper
+
+Preparation:
+1. Cook chicken with onion, garlic, and spices.
+2. Add olives and lemon juice.
+3. Simmer until sauce thickens.
+4. Serve with bread.

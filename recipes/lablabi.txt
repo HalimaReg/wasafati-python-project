@@ -1,0 +1,17 @@
+Dish: Lablabi
+Country: Tunisia
+
+Ingredients:
+- Chickpeas
+- Garlic
+- Cumin
+- Olive oil
+- Bread
+- Harissa
+- Lemon
+
+Preparation:
+1. Boil chickpeas until soft.
+2. Add garlic, cumin, and salt.
+3. Place bread in a bowl and pour chickpea soup over it.
+4. Add harissa, olive oil, and lemon before serving.

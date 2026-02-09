@@ -1,0 +1,15 @@
+Dish: Couscous
+Country: Algeria
+
+Ingredients:
+- Semolina
+- Lamb or chicken
+- Chickpeas
+- Carrots
+- Zucchini
+- Spices
+
+Preparation:
+1. Steam the semolina.
+2. Cook the meat with vegetables and spices.
+3. Serve semolina topped with sauce and vegetables.
